@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="sk">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>A_PLY konfigurátor stolíkov</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Sometype+Mono:wght@400;500&display=swap">
+  <script type="module" crossorigin src="./assets/stoliky-BQTbaqrJ.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/OrbitControls-B4K3NPKL.js">
+  <link rel="modulepreload" crossorigin href="./assets/scene-QUZwjmfz.js">
+  <link rel="stylesheet" crossorigin href="./assets/scene-Bwb1gSnW.css">
+</head>
+<body class="stolik">
+<div class="wland" id="wland"></div>
+<div class="websec top" aria-hidden="true"><button type="button" class="kclose" id="kclose"></button></div>
+
+<div class="work">
+  <div class="logo">A_PLY</div>
+  <aside class="panel vpanel" id="vars"></aside>
+  <div class="left">
+    <div class="stage" id="stage">
+      <div class="canvas" id="canvas"><div class="labels" id="labels"></div><div class="viewbar"><span id="views" role="group"></span><i></i><span id="opens"></span></div></div>
+      <div class="float asmbar" id="asmbar"></div>
+      <div class="right tools" id="tools">
+    <button type="button" class="ib q" id="undo" data-i18n-aria="undo" data-i18n-tip="undo"><svg class="i" viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg></button>
+    <button type="button" class="ib q" id="redo" data-i18n-aria="redo" data-i18n-tip="redo"><svg class="i" viewBox="0 0 24 24"><path d="M15 14l5-5-5-5"/><path d="M20 9H10a6 6 0 0 0 0 12h3"/></svg></button>
+    <button type="button" class="ib q" id="acreset" data-i18n-aria="acReset" data-i18n-tip="acReset"><svg class="i" viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4.5 4.5v4h4"/></svg></button>
+    <span class="acwrap"><button type="button" class="ib q exbtn" id="exbtn" aria-haspopup="menu" aria-expanded="false" data-i18n-aria="acShare" data-i18n-tip="acShare"><svg class="i" viewBox="0 0 24 24"><path d="M12 14.5V3.5"/><path d="M7.5 8L12 3.5 16.5 8"/><path d="M5 12.5v6a1.5 1.5 0 0 0 1.5 1.5h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg></button>
+      <div class="acmenu exmenu" id="exmenu" role="menu" hidden><button type="button" role="menuitem" data-exlink><span data-i18n="tbLink">Kopírovať odkaz na stolík</span></button><p class="exmsg2" id="exmsg2"></p></div></span>
+    <span class="ai langdd"><button type="button" class="tl-q langbtn" id="langbtn" aria-haspopup="listbox" aria-expanded="false" data-i18n-aria="lang"><span id="langcur">SK</span><span class="chev"></span></button><div class="pop langpop" id="langpop" role="listbox" hidden></div></span>
+  </div>
+      <div class="float pricebar" id="pricebar" aria-live="polite"></div>
+    </div>
+  </div>
+</div>
+
+<div class="dlg" id="dlg" hidden>
+  <div>
+    <div class="phead"><h2 id="dlgh" data-i18n="shareT"></h2><button type="button" class="ib sm" id="dlgx" data-i18n-aria="close" data-i18n-title="close"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <p class="hint" data-i18n="copyFb"></p>
+    <textarea id="dlgt" readonly aria-label="Odkaz"></textarea>
+  </div>
+</div>
+
+</body>
+</html>
